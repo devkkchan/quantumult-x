@@ -2,23 +2,33 @@
 # Residence-country local services, system services that must not be proxied.
 # One rule per line: TYPE, value   (no policy here, the profile sets it)
 
-# --- Singapore local ---
-HOST-SUFFIX, gov.sg
-HOST-SUFFIX, edu.sg
-HOST-SUFFIX, singtel.com
-HOST-SUFFIX, starhub.com
-HOST-SUFFIX, m1.com.sg
-HOST-SUFFIX, dbs.com.sg
-HOST-SUFFIX, posb.com.sg
-HOST-SUFFIX, uob.com.sg
-HOST-SUFFIX, ocbc.com
+# --- Malaysia local ---
+HOST-SUFFIX, gov.my
+HOST-SUFFIX, edu.my
+HOST-SUFFIX, maxis.com.my
+HOST-SUFFIX, celcomdigi.com
+HOST-SUFFIX, digi.com.my
+HOST-SUFFIX, umobile.com
+HOST-SUFFIX, yes.my
+HOST-SUFFIX, tm.com.my
+HOST-SUFFIX, maybank.com.my
+HOST-SUFFIX, cimb.com.my
+HOST-SUFFIX, publicbank.com.my
+HOST-SUFFIX, rhbgroup.com
+HOST-SUFFIX, hlb.com.my
+HOST-SUFFIX, ambank.com.my
+HOST-SUFFIX, touchngo.com.my
 HOST-SUFFIX, grab.com
-HOST-SUFFIX, shopee.sg
-HOST-SUFFIX, lazada.sg
-HOST-SUFFIX, carousell.sg
-HOST-SUFFIX, straitstimes.com
-HOST-SUFFIX, channelnewsasia.com
-HOST-SUFFIX, todayonline.com
+HOST-SUFFIX, shopee.com.my
+HOST-SUFFIX, lazada.com.my
+HOST-SUFFIX, mudah.my
+HOST-SUFFIX, carousell.com.my
+HOST-SUFFIX, airasia.com
+HOST-SUFFIX, malaysiaairlines.com
+HOST-SUFFIX, malaysiakini.com
+HOST-SUFFIX, thestar.com.my
+HOST-SUFFIX, nst.com.my
+HOST-SUFFIX, sinchew.com.my
 
 # --- Apple (direct abroad) ---
 HOST-SUFFIX, apple.com
