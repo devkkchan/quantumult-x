@@ -11,7 +11,10 @@ No third-party rule sets are used. Every domain here was added on purpose.
 | `rules/Reject.list` | `reject` | Ad / tracking domains |
 | `rules/China.list` | `China` | Mainland services geo-blocked or degraded abroad (Bilibili, iQiyi, Youku, Tencent Video, NetEase Cloud Music, Mango TV, CCTV, Weibo, Zhihu, Xiaohongshu...) |
 | `rules/AI.list` | `AI` | OpenAI, Claude, Gemini (HOST rules only), Copilot, Perplexity, Grok, etc. |
-| `rules/Final.list` | `Final` (default direct) | Telegram, WhatsApp, TikTok, Netflix, Disney+, X |
+
+Telegram, WhatsApp, TikTok, Netflix, Disney+ and X are intentionally
+**not** listed anywhere: they fall through to the profile's last rule,
+`final, direct`.
 
 YouTube and Spotify are intentionally **not** listed yet.
 
@@ -30,12 +33,12 @@ IP-CIDR, 1.2.3.0/24, no-resolve
   subdomain should move (e.g. `v.qq.com`, `music.163.com`,
   `gemini.google.com` — never pull all of `qq.com` / `google.com` in).
 - A domain suffix may live in **only one** list. First match wins in
-  Quantumult X, and the profile order is: Direct, Reject, AI, Final, China.
+  Quantumult X, and the profile order is: Direct, Reject, AI, China.
 
 ## Setup
 
 1. Create a public GitHub repo named `quantumult-x` and push this folder.
-2. `inbound.conf` already points at `devkkchan` (5 URLs). Fill
+2. `inbound.conf` already points at `devkkchan` (4 URLs). Fill
    in your subscription in `[server_remote]`. Never commit a real
    subscription URL — keep the committed copy as a placeholder.
 3. Import `inbound.conf` in Quantumult X (download from your repo's raw
