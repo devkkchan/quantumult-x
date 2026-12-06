@@ -1,0 +1,39 @@
+# 30-AI.list -> force-policy=AI (US by default)
+# AI services that need a supported region.
+# One rule per line: TYPE, value   (no policy here, the profile sets it)
+
+# --- OpenAI / ChatGPT ---
+HOST-SUFFIX, openai.com
+HOST-SUFFIX, chatgpt.com
+HOST-SUFFIX, oaistatic.com
+HOST-SUFFIX, oaiusercontent.com
+
+# --- Anthropic / Claude ---
+HOST-SUFFIX, anthropic.com
+HOST-SUFFIX, claude.ai
+HOST-SUFFIX, claude.com
+
+# --- Google AI (narrow HOST rules: do not pull all of google.com in) ---
+HOST, gemini.google.com
+HOST, bard.google.com
+HOST, aistudio.google.com
+HOST, ai.google.dev
+HOST, generativelanguage.googleapis.com
+
+# --- Microsoft Copilot (narrow) ---
+HOST, copilot.microsoft.com
+
+# --- Others ---
+HOST-SUFFIX, perplexity.ai
+HOST-SUFFIX, x.ai
+HOST-SUFFIX, grok.com
+HOST-SUFFIX, mistral.ai
+HOST-SUFFIX, cohere.com
+HOST-SUFFIX, cohere.ai
+HOST-SUFFIX, huggingface.co
+HOST-SUFFIX, poe.com
+HOST-SUFFIX, character.ai
+HOST-SUFFIX, midjourney.com
+HOST-SUFFIX, runwayml.com
+HOST-SUFFIX, cursor.com
+HOST-SUFFIX, cursor.sh
