@@ -1,0 +1,61 @@
+# 20-China.list -> force-policy=China (回国 group)
+# Mainland-China services that are geo-blocked or degraded outside China.
+# Services that work fine abroad (WeChat, Alipay, Taobao, JD, Meituan...)
+# are intentionally NOT here: they fall through to Final/direct.
+# One rule per line: TYPE, value   (no policy here, the profile sets it)
+
+# --- Bilibili ---
+HOST-SUFFIX, bilibili.com
+HOST-SUFFIX, biliapi.com
+HOST-SUFFIX, biliapi.net
+HOST-SUFFIX, bilivideo.com
+HOST-SUFFIX, hdslb.com
+HOST-SUFFIX, acg.tv
+
+# --- iQiyi ---
+HOST-SUFFIX, iqiyi.com
+HOST-SUFFIX, iqiyipic.com
+HOST-SUFFIX, qiyi.com
+HOST-SUFFIX, pps.tv
+
+# --- Youku ---
+HOST-SUFFIX, youku.com
+HOST-SUFFIX, tudou.com
+HOST-SUFFIX, ykimg.com
+
+# --- Tencent Video / Music (narrow: do not pull all of qq.com in) ---
+HOST, v.qq.com
+HOST-SUFFIX, video.qq.com
+HOST, y.qq.com
+HOST-SUFFIX, gtimg.com
+HOST-SUFFIX, qpic.cn
+
+# --- NetEase Cloud Music (narrow: do not pull all of 163.com in) ---
+HOST, music.163.com
+HOST-SUFFIX, music.126.net
+
+# --- Other China music / audio ---
+HOST-SUFFIX, kugou.com
+HOST-SUFFIX, kuwo.cn
+HOST-SUFFIX, ximalaya.com
+HOST-SUFFIX, xmcdn.com
+
+# --- Mango TV / CCTV ---
+HOST-SUFFIX, mgtv.com
+HOST-SUFFIX, mango-tv.com
+HOST-SUFFIX, hunantv.com
+HOST-SUFFIX, cctv.com
+HOST-SUFFIX, cntv.cn
+
+# --- China content communities ---
+HOST-SUFFIX, weibo.com
+HOST-SUFFIX, weibo.cn
+HOST-SUFFIX, sinaimg.cn
+HOST-SUFFIX, douban.com
+HOST-SUFFIX, doubanio.com
+HOST-SUFFIX, zhihu.com
+HOST-SUFFIX, zhimg.com
+HOST-SUFFIX, xiaohongshu.com
+HOST-SUFFIX, xhscdn.com
+HOST-SUFFIX, baidu.com
+HOST-SUFFIX, bdstatic.com
