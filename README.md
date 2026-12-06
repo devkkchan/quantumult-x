@@ -7,11 +7,11 @@ No third-party rule sets are used. Every domain here was added on purpose.
 
 | File | Policy in Quantumult X | What goes in it |
 | --- | --- | --- |
-| `rules/00-Direct.list` | `direct` | Residence-country local services, Apple, Microsoft |
-| `rules/10-Reject.list` | `reject` | Ad / tracking domains |
-| `rules/20-China.list` | `China` | Mainland services geo-blocked or degraded abroad (Bilibili, iQiyi, Youku, Tencent Video, NetEase Cloud Music, Mango TV, CCTV, Weibo, Zhihu, Xiaohongshu...) |
-| `rules/30-AI.list` | `AI` | OpenAI, Claude, Gemini (HOST rules only), Copilot, Perplexity, Grok, etc. |
-| `rules/40-Final.list` | `Final` (default direct) | Telegram, WhatsApp, TikTok, Netflix, Disney+, X |
+| `rules/Direct.list` | `direct` | Residence-country local services, Apple, Microsoft |
+| `rules/Reject.list` | `reject` | Ad / tracking domains |
+| `rules/China.list` | `China` | Mainland services geo-blocked or degraded abroad (Bilibili, iQiyi, Youku, Tencent Video, NetEase Cloud Music, Mango TV, CCTV, Weibo, Zhihu, Xiaohongshu...) |
+| `rules/AI.list` | `AI` | OpenAI, Claude, Gemini (HOST rules only), Copilot, Perplexity, Grok, etc. |
+| `rules/Final.list` | `Final` (default direct) | Telegram, WhatsApp, TikTok, Netflix, Disney+, X |
 
 YouTube and Spotify are intentionally **not** listed yet.
 
